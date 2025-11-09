@@ -1,0 +1,48 @@
+<resources>
+    <!-- Nombre de la app -->
+    <string name="app_name">Super Mario App</string>
+
+    <!-- Accesibilidad -->
+    <string name="cd_character_image">Imagen del personaje</string>
+
+    <!-- Drawer / Toolbar -->
+    <string name="nav_open">Abrir menú</string>
+    <string name="nav_close">Cerrar menú</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="nav_language">Idioma</string>
+    <string name="cd_character_list">Listado de personajes</string>
+
+
+    <!-- Snackbar / Toast -->
+    <string name="snackbar_welcome">Bienvenidos al mundo de Mario</string>
+    <string name="toast_selected">Se ha seleccionado el personaje %1$s</string>
+
+    <!-- Menú contextual -->
+    <string name="about_title">Acerca de...</string>
+    <string name="about_message">Aplicación desarrollada por David Puertas López. Versión 1.0.</string>
+
+    <!-- Detalle -->
+    <string name="detail_title">Detalle del personaje</string>
+
+    <!-- Ajustes -->
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_language_label">Idioma de la aplicación</string>
+    <string name="settings_language_switch">Inglés</string>
+
+    <!-- Personajes -->
+    <string name="mario_name">Mario</string>
+    <string name="luigi_name">Luigi</string>
+    <string name="peach_name">Peach</string>
+    <string name="toad_name">Toad</string>
+
+    <string name="mario_desc">Héroe del Reino Champiñón</string>
+    <string name="luigi_desc">Hermano de Mario</string>
+    <string name="peach_desc">Princesa del Reino Champiñón</string>
+    <string name="toad_desc">Leal habitante del Reino Champiñón</string>
+
+    <string name="mario_abilities">Salta alto • Héroe del Reino Champiñón</string>
+    <string name="luigi_abilities">Salto flotante • Valiente y tímido</string>
+    <string name="peach_abilities">Planeo con vestido • Carismática</string>
+    <string name="toad_abilities">Velocidad • Lealtad</string>
+</resources>

@@ -1,0 +1,33 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema principal de la aplicación -->
+    <style name="Theme.SuperMarioApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Colores base -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="android:statusBarColor">?attr/colorPrimary</item>
+
+        <!-- Fondo general -->
+        <item name="android:windowBackground">?attr/colorSurface</item>
+    </style>
+
+    <!-- Estilo para la Toolbar -->
+    <style name="Widget.App.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="titleTextColor">@android:color/white</item>
+        <item name="android:background">?attr/colorPrimary</item>
+    </style>
+
+    <!-- Estilo para las tarjetas -->
+    <style name="Widget.App.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+    </style>
+
+    <!-- Apariencia de texto general -->
+    <style name="TextAppearance.App.H1" parent="TextAppearance.Material3.TitleLarge"/>
+    <style name="TextAppearance.App.Body" parent="TextAppearance.Material3.BodyMedium"/>
+    <style name="TextAppearance.App.BodyBold" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.App.CardTitle" parent="TextAppearance.Material3.TitleMedium"/>
+    <style name="TextAppearance.App.CardSubtitle" parent="TextAppearance.Material3.BodySmall"/>
+</resources>

@@ -1,0 +1,48 @@
+<resources>
+    <!-- App name -->
+    <string name="app_name">Super Mario App</string>
+
+    <!-- Accessibility -->
+    <string name="cd_character_image">Character image</string>
+
+    <!-- Drawer / Toolbar -->
+    <string name="nav_open">Open menu</string>
+    <string name="nav_close">Close menu</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_language">Language</string>
+    <string name="cd_character_list">Listado de personajes</string>
+
+
+    <!-- Snackbar / Toast -->
+    <string name="snackbar_welcome">Welcome to Mario s world</string>
+    <string name="toast_selected">Character selected: %1$s</string>
+
+    <!-- Context menu -->
+    <string name="about_title">About...</string>
+    <string name="about_message">Application developed by David Puertas López. Version 1.0.</string>
+
+    <!-- Detail -->
+    <string name="detail_title">Character detail</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language_label">App language</string>
+    <string name="settings_language_switch">English</string>
+
+    <!-- Characters -->
+    <string name="mario_name">Mario</string>
+    <string name="luigi_name">Luigi</string>
+    <string name="peach_name">Peach</string>
+    <string name="toad_name">Toad</string>
+
+    <string name="mario_desc">Hero of the Mushroom Kingdom</string>
+    <string name="luigi_desc">Mario s brother</string>
+    <string name="peach_desc">Princess of the Mushroom Kingdom</string>
+    <string name="toad_desc">Loyal citizen of the Mushroom Kingdom</string>
+
+    <string name="mario_abilities">High jump • Mushroom Kingdom hero</string>
+    <string name="luigi_abilities">Floaty jump • Brave and shy</string>
+    <string name="peach_abilities">Dress glide • Charismatic</string>
+    <string name="toad_abilities">Speed • Loyalty</string>
+</resources>

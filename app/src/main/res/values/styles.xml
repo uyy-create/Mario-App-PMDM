@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 🌞 Tema principal claro -->
+    <style name="Theme.MarioApp" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Colores base -->
+        <item name="colorPrimary">@color/md_theme_light_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_light_onPrimary</item>
+        <item name="colorSecondary">@color/md_theme_light_secondary</item>
+        <item name="colorOnSecondary">@color/md_theme_light_onSecondary</item>
+
+        <item name="colorOnBackground">@color/md_theme_light_onBackground</item>
+        <item name="colorSurface">@color/md_theme_light_surface</item>
+        <item name="colorOnSurface">@color/md_theme_light_onSurface</item>
+
+        <!-- Estilo general -->
+        <item name="android:statusBarColor">@color/md_theme_light_primary</item>
+        <item name="android:navigationBarColor">@color/md_theme_light_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- Fuente moderna y redondeos suaves -->
+        <item name="android:fontFamily">@font/poppins_regular</item>
+        <item name="android:buttonStyle">@style/Widget.MarioApp.Button</item>
+        <item name="android:switchStyle">@style/Widget.MarioApp.Switch</item>
+        <item name="android:toolbarStyle">@style/Widget.MarioApp.Toolbar</item>
+    </style>
+
+    <!-- 🌚 Tema oscuro -->
+    <style name="Theme.MarioApp.Dark" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/md_theme_dark_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_dark_onPrimary</item>
+        <item name="colorSecondary">@color/md_theme_dark_secondary</item>
+        <item name="colorOnSecondary">@color/md_theme_dark_onSecondary</item>
+
+        <item name="colorOnBackground">@color/md_theme_dark_onBackground</item>
+        <item name="colorSurface">@color/md_theme_dark_surface</item>
+        <item name="colorOnSurface">@color/md_theme_dark_onSurface</item>
+
+        <item name="android:fontFamily">@font/poppins_regular</item>
+        <item name="android:buttonStyle">@style/Widget.MarioApp.Button</item>
+        <item name="android:switchStyle">@style/Widget.MarioApp.Switch</item>
+        <item name="android:toolbarStyle">@style/Widget.MarioApp.Toolbar</item>
+    </style>
+
+    <!-- 🟢 Botones -->
+    <style name="Widget.MarioApp.Button" parent="Widget.Material3.Button">
+        <item name="android:backgroundTint">@color/colorAccent</item>
+        <item name="android:textColor">@color/white</item>
+
+        <item name="android:elevation">4dp</item>
+
+    </style>
+
+    <!-- 🟣 Switch -->
+    <style name="Widget.MarioApp.Switch" parent="Widget.Material3.CompoundButton.Switch">
+        <item name="android:thumbTint">@color/colorAccent</item>
+
+    </style>
+
+    <!-- 🔵 Toolbar -->
+    <style name="Widget.MarioApp.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/md_theme_light_primary</item>
+        <item name="android:titleTextColor">@color/md_theme_light_onPrimary</item>
+        <item name="android:elevation">6dp</item>
+    </style>
+
+</resources>
